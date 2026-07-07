@@ -1,0 +1,9 @@
+matplotlib==3.10.8
+numpy==2.3.5
+pandas==2.3.3
+pyjuice==2.4.0
+scikit-learn==1.8.0
+seaborn==0.13.2
+torch==2.9.1
+torch-geometric==2.7.0
+torcheval==0.0.7
